@@ -414,7 +414,7 @@ async function tryTranslate() {
             method: 'POST',
             headers: {
                 'Content-Type': 'application/json',
-                'X-Client': 'laterano-addon'
+                'X-Client': 'laterani-addon'
             },
             body: JSON.stringify({ indoText: text1, engText: text2 }) 
         });

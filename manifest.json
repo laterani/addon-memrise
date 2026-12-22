@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Memrise AI",
   "version": "3.3",
-  "description": "Trợ lý dịch từ vựng song ngữ tự động trên Memrise qua Laterano AI Gateway",
+  "description": "Trợ lý dịch từ vựng song ngữ tự động trên Memrise qua Laterani AI Gateway",
   "permissions": ["storage", "activeTab"],
   "host_permissions": [
     "https://*.memrise.com/*",
